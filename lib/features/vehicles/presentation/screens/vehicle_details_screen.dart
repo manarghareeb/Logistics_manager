@@ -34,7 +34,6 @@ class VehicleDetailsScreen extends StatelessWidget {
             Text("Type: ${vehicle.type}"),
             Text("Status: ${vehicle.status}"),
             const SizedBox(height: 16),
-
             // Assigned Driver
             Text(
               "Assigned Driver:",
@@ -46,7 +45,6 @@ class VehicleDetailsScreen extends StatelessWidget {
                   : "No driver assigned",
             ),
             const SizedBox(height: 16),
-
             // Current Trip
             Text(
               "Current Trip:",

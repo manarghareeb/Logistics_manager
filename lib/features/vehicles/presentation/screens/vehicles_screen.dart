@@ -11,7 +11,6 @@ class VehiclesScreen extends StatelessWidget {
     final vehicleVM = Provider.of<VehicleViewModel>(context);
 
     return Scaffold(
-      //appBar: AppBar(title: const Text("Vehicles")),
       body: ListView.builder(
         itemCount: vehicleVM.vehicles.length,
         itemBuilder: (context, index) {

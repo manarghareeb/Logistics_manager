@@ -25,7 +25,7 @@ class _AssignTripScreenState extends State<AssignTripScreen> {
   final pickupController = TextEditingController();
   final dropoffController = TextEditingController();
 
-  void _assignTrip() {
+  void assignTrip() {
     if (selectedDriver != null &&
         selectedVehicle != null &&
         pickupController.text.isNotEmpty &&
@@ -87,7 +87,6 @@ class _AssignTripScreenState extends State<AssignTripScreen> {
                 onChanged: (value) => setState(() => selectedVehicle = value),
               ),
               const SizedBox(height: 12),
-              
               TextField(
                 controller: pickupController,
                 decoration: const InputDecoration(labelText: "Pickup Location"),
@@ -99,7 +98,7 @@ class _AssignTripScreenState extends State<AssignTripScreen> {
               ),
               const SizedBox(height: 20),
               ElevatedButton(
-                onPressed: _assignTrip,
+                onPressed: assignTrip,
                 child: const Text("Assign Trip"),
               ),
             ],

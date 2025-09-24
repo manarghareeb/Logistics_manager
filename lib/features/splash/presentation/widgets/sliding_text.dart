@@ -16,7 +16,7 @@ class SlidingText extends StatelessWidget {
             'Let\'s go 🚀', 
             textAlign: TextAlign.center,
             style: const TextStyle(
-              fontSize: 28,
+              fontSize: 20,
               fontWeight: FontWeight.bold,
               color: Colors.blue,
             ),

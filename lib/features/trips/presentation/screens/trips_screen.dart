@@ -16,7 +16,6 @@ class TripsScreen extends StatelessWidget {
     final vehicleVM = Provider.of<VehicleViewModel>(context, listen: false);
 
     return Scaffold(
-      //appBar: AppBar(title: const Text("Trips")),
       body: ListView.builder(
         itemCount: tripVM.trips.length,
         itemBuilder: (context, index) {

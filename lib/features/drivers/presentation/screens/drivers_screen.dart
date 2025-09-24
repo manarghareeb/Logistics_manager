@@ -14,7 +14,6 @@ class DriversScreen extends StatelessWidget {
     final driversVM = Provider.of<DriverViewModel>(context);;
 
     return Scaffold(
-      //appBar: AppBar(title: const Text("Drivers")),
       body: ListView.builder(
         itemCount: driversVM.drivers.length,
         itemBuilder: (context, index) {

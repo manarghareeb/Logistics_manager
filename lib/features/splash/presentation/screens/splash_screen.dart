@@ -10,7 +10,8 @@ class SplashScreen extends StatefulWidget {
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
-class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderStateMixin {
+class _SplashScreenState extends State<SplashScreen>
+    with SingleTickerProviderStateMixin {
   late AnimationController animationController;
   late Animation<Offset> slidingAnimation;
 
@@ -36,12 +37,11 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       duration: Duration(seconds: 3),
     );
     slidingAnimation = Tween<Offset>(
-      begin: const Offset(-1.5, 0), 
-      end: Offset.zero, 
-    ).animate(CurvedAnimation(
-      parent: animationController,
-      curve: Curves.easeOut,        
-    ));
+      begin: const Offset(-1.5, 0),
+      end: Offset.zero,
+    ).animate(
+      CurvedAnimation(parent: animationController, curve: Curves.easeOut),
+    );
     animationController.forward();
   }
 
@@ -51,21 +51,26 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     super.dispose();
   }
 
+  @override
   Widget build(BuildContext context) {
     final size = MediaQuery.of(context).size;
-
     return Scaffold(
-      body: Column(
-        children: [
-          Lottie.asset(
-            'assets/Car insurance offers loading page.json',
-            width: size.width,
-            height: size.height * 0.6,
-            fit: BoxFit.cover,
+      body: SafeArea(
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Lottie.asset(
+                'assets/Car insurance offers loading page.json',
+                width: size.width * 0.5,
+                height: size.height * 0.3,
+                fit: BoxFit.contain,
+              ),
+              SlidingText(slidingAnimation: slidingAnimation),
+            ],
           ),
-          const SizedBox(height: 20),
-          SlidingText(slidingAnimation: slidingAnimation),
-        ],
+        ),
       ),
     );
   }

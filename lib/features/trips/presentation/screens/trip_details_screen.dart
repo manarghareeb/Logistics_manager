@@ -22,7 +22,7 @@ class _TripDetailsScreenState extends State<TripDetailsScreen> {
     status = widget.trip.status;
   }
 
-  void _updateStatus(String newStatus) {
+  void updateStatus(String newStatus) {
     setState(() {
       status = newStatus;
       widget.trip.status = newStatus;
@@ -63,11 +63,11 @@ class _TripDetailsScreenState extends State<TripDetailsScreen> {
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 ElevatedButton(
-                  onPressed: () => _updateStatus("In Progress"),
+                  onPressed: () => updateStatus("In Progress"),
                   child: const Text("Start Trip"),
                 ),
                 ElevatedButton(
-                  onPressed: () => _updateStatus("Completed"),
+                  onPressed: () => updateStatus("Completed"),
                   child: const Text("Complete Trip"),
                 ),
               ],

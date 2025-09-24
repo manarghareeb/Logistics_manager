@@ -14,17 +14,16 @@ It allows assigning trips, selecting pickup and drop-off locations, and tracking
 - Mock data is used for drivers, vehicles, and trips.
 - No backend; data is stored in memory.
 - Each driver and vehicle can only have one active trip at a time.
-- Locations are selected using a map picker without any API key.
 
 ## Features Implemented
 - View list of trips with driver, vehicle, pickup & drop-off, and status.
 - Assign new trips to available drivers and vehicles.
-- Map picker to select pickup and drop-off locations.
 - Status updates reflected immediately for drivers and vehicles.
 - Responsive UI using Flexible, Expanded, and scrollable columns.
 
 ## Chosen Screen
 **Trips Screen**
 - Allows the logistics manager to view all trips, assign new trips, and select locations interactively.
+
 
 
